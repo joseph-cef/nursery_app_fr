@@ -1,0 +1,3 @@
+ PySide6>=6.4.0
+reportlab>=3.6.12
+fpdf2>=2.7.4
